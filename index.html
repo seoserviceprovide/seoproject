@@ -64,14 +64,14 @@ nav a.btn{color:#fff}
 .serp{background:#fff;color:var(--ink);border-radius:14px;padding:20px;box-shadow:0 30px 60px #00000055;transform:rotate(1.5deg);transition:transform .4s;cursor:pointer;opacity:0;animation:up .9s .4s forwards}
 .serp:hover{transform:rotate(0)}
 .sbar{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:13px;color:var(--mute);margin-bottom:14px}
-.slist{position:relative;height:250px}
-.res{position:absolute;left:0;right:0;height:56px;padding:6px 10px;border-radius:8px;transition:transform 1.4s cubic-bezier(.65,0,.25,1)}
+.slist{position:relative;height:350px;margin-bottom:6px}
+.res{position:absolute;left:0;right:0;height:64px;padding:7px 12px;border-radius:8px;line-height:1.35;transition:transform 1.4s cubic-bezier(.65,0,.25,1)}
 .res b{display:block;font-size:14px;color:#1a0dab;font-weight:600}
 .res i{display:block;font-style:normal;font-size:12px;color:#188038}
 .res small{display:block;font-size:12px;color:var(--mute)}
 .res.me{background:#eaf2ff;box-shadow:inset 3px 0 0 var(--green);z-index:2}
 .rank{position:absolute;right:10px;top:8px;background:var(--green);color:#fff;font-weight:600;font-size:13px;padding:2px 10px;border-radius:20px}
-.pg{margin-top:10px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between}
+.pg{margin-top:4px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);display:flex;justify-content:space-between}
 .pg strong{color:var(--green)}
 
 /* results (index-v3 look) */
@@ -350,7 +350,7 @@ addEventListener("scroll", () => {
 
 /* hero SERP: our result climbs from position 58 to 1 (click to replay) */
 const sites = [["Top Skincare Clinic","topskincare.com.au"],["Beauty Trends Blog","beautytrends.net"],["Skin Care Wiki","skincarewiki.org"],["Clinic Directory","cliniclist.com"]];
-const list = $("list"), ROW = 62;
+const list = $("list"), ROW = 70;
 const mk = (t, u, me) => { const d = document.createElement("div"); d.className = "res" + (me ? " me" : "");
   d.innerHTML = `<b>${t}</b><i>${u}</i><small>Professional care, honest advice and real results.</small>` + (me ? '<span class="rank" id="rk">#58</span>' : ""); list.appendChild(d); return d; };
 const others = sites.map(s => mk(s[0], s[1], false)), me = mk("Your Website | Skincare Clinic", "yourwebsite.com", true);
